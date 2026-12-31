@@ -14,5 +14,5 @@ My resume PDF will be uploaded here.
 
 Interested in my professional background?
 
-👉 [Download My Resume (PDF)](Resume/zhen_Yu_resume.pdf)
+👉 [Download My Resume (PDF)](Resume/zhenyu_resume.pdf)
 
