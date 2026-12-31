@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Zhen Yu! 👋
 
-<!--
-**Ozy886/Ozy886** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Security Technology Graduate | Data Centre Operations | Networking | Cybersecurity
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
+I'm an IT Security Technology graduate with an interest in networking, cybersecurity, and IT infrastructure.
+
+Currently, I'm gaining hands-on experience in data centre operations while continuously developing my technical knowledge and practical skills.
+
+### 🎓 Education
+- Degree in IT Security Technology
+
+### 💼 Experience
+- Data Centre IT Engineer at ZData
+- Learning data centre infrastructure, operations, and troubleshooting.
+
+### 🛠️ Technical Interests
+- Computer Networking
+- Cisco CCNA
+- Cybersecurity
+- Linux Administration
+- Network Security
+- Data Centre Infrastructure
+
+### 📚 Currently Learning
+- CCNA Networking Fundamentals
+- IP Addressing and Subnetting
+- VLAN and Routing
+- Cisco Packet Tracer
+- Network Troubleshooting
+
+### 🎯 Career Goal
+To build a career in IT Infrastructure, Networking, and Cybersecurity, with the goal of working in Singapore.
+
+---
+
+Thanks for visiting my profile! 🚀
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
