@@ -36,6 +36,3 @@ To build a career in IT Infrastructure, Networking, and Cybersecurity, with the 
 ---
 
 Thanks for visiting my profile! 🚀
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
